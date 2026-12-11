@@ -1,7 +1,7 @@
 # PlanZe
 
 **PlanZe** je web aplikacija za organizaciju školskih obveza. Omogućuje praćenje zadaća i ispita, upravljanje predmetima te pregled rokova u kalendaru.
-
+Web Apk je aktivna za pregled (nije funkcionalna nego samo se može vidjeti statična stranica): https://noahusic-dev.github.io/Plan-Ze/
 ---
 
 ## Glavne funkcionalnosti
