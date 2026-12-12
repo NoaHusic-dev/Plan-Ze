@@ -17,6 +17,7 @@ nav {
     padding: 5px;
     width: fit-content;
     margin: 0 auto 15px auto;
+    animation: fade 1s;
 }
 h1 {
     font-family: Arial, sans-serif;
@@ -27,18 +28,35 @@ button {
     color: #ffffff;
     border: none;
     padding: 10px 20px;
-    text-align: center;
-    text-decoration: none;
-    display: inline-block;
     font-size: 16px;
-    margin: 4px 2px;
     cursor: pointer;
     border-radius: 30px;
+    transition: 0.3s;
 }
-
+button:hover {
+    background-color: #38bdf8;
+    transform: translateY(-3px);
+    box-shadow: 0 0 12px #0284c7;
+}
+button:active {
+    transform: scale(0.95);
+}
+.border1 {
+    text-align: center;
+    animation: fade 1.5s;
+}
 .gumbi-stupac {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 10px;
+}
+@keyframes fade {
+    from { 
+        opacity: 0; 
+        transform: translateY(15px);
+    }
+    to { opacity: 1; 
+        transform: translateY(0);
+    }
 }
