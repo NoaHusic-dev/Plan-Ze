@@ -46,7 +46,6 @@ Plan-Ze/
 │   ├── dashboard.html        # Glavni pregled
 │   ├── index.html            # Početna stranica
 │   └── tasks.html            # Zadaće (ostale stranice u izradi)
-├── .env.example              # Primjer konfiguracijskih varijabli
 ├── .gitignore                # Datoteke i mape isključene iz Gita
 ├── requirements.txt          # Potrebni Python paketi
 └── README.md                 # Dokumentacija projekta
