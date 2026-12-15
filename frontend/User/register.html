@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<form action="register_page.php" method="post">
+    <h3>Registration Form</h3>
+    <div class="container">
+        <label for="email"><b>Email</b></label>
+        <input type="email" name="email" id="email" required>
+
+        <label for="psw"><b>Password</b></label>
+        <input type="password" name="psw" id="psw" required>
+
+        <label for="psw-repeat"><b>Repeat Password</b></label>
+        <input type="password" name="psw-repeat" id="psw-repeat" required>
+
+        <button type="submit" class="registerbtn">Register</button>
+    </div>
+    <p>Already have an account? <a href="login_page.php">Sign in</a></p>
+</form>
+</body>
+</html>
