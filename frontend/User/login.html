@@ -2,10 +2,10 @@
 <html>
 <head>
     <title>Login</title>
-    <link rel="stylesheet" href="auth.css">
+    <link rel="stylesheet" href="/frontend/css/auth.css">
 </head>
 <body>
-<form action="login_page.php" method="post">
+<form action="/frontend/php/login_page.php" method="post">
     <h3>Login Form</h3>
     <div class="container">
         <label for="email"><b>Email:</b></label>
@@ -14,10 +14,11 @@
         <label for="passwd"><b>Password:</b></label>
         <input type="password" placeholder="Enter Password" name="passwd" required>
         <br><br>
+        <span class="pswd">Forgot <a href="#">password?</a></span>
+        <br><br>
         <label><input type="checkbox" name="remember"> Keep me logged in</label>
         <br><br>
         <button type="submit">Login</button>
-        <span class="pswd">Forgot <a href="#">password?</a></span>
     </div>
 </form>
 </body>
