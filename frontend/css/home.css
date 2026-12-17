@@ -29,7 +29,12 @@ h1 {
     font-family: 'Silkscreen', sans-serif;
     font-size: 32px;
     color: #5bb5ff;
-    text-shadow: -2px -2px 0 #0b5ed7, 2px -2px 0 #0b5ed7, -2px 2px #0b5ed7, 2px 2px 0 #0b5ed7;}
+    text-shadow: 
+        -2px -2px 0 #0b5ed7, 
+         2px -2px 0 #0b5ed7, 
+        -2px 2px #0b5ed7, 
+         2px 2px 0 #0b5ed7;
+}
 
 h1:hover {
     color: #93d5ff;
