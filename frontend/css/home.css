@@ -1,67 +1,148 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
-    background-color: #18181b;
-    color: #f4f4f5;
+    margin: 0 auto;
+    padding: 20px;
+    max-width: 900px;
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    background-color: #18181b;
+    color: #f4f4f5;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
     align-items: center;
-    min-height: 800px;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+h1 {
     margin: 0;
 }
-nav {
-    margin-bottom: 20px;
+
+nav,
+.gumbi {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
 }
-.border {
-    background-color: #27272a;
-    border: 2px solid #38bdf8;
-    border-radius: 8px;
-    padding: 5px;
-    width: fit-content;
-    margin: 0 auto 15px auto;
-    animation: fade 1s;
+
+.gumbi {
+    justify-content: center;
+    margin-top: 24px;
 }
-h1 {
-    font-family: Arial, sans-serif;
-    color: #f4f4f5;
-}
-button {
+
+/* Linkovi koji izgledaju kao gumbi */
+.gumb {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 2px solid #0284c7;
+    border-radius: 30px;
     background-color: #0284c7;
     color: #ffffff;
-    border: none;
-    padding: 10px 20px;
-    font-size: 16px;
-    cursor: pointer;
-    border-radius: 30px;
+    text-decoration: none;
     transition: 0.3s;
 }
-button:hover {
-    background-color: #38bdf8;
+
+.gumb-obrub {
+    background-color: transparent;
+}
+
+.gumb:hover {
+    background-color: #0369a1;
+    border-color: #38bdf8;
     transform: translateY(-3px);
     box-shadow: 0 0 12px #0284c7;
 }
-button:active {
+
+.gumb:active {
     transform: scale(0.95);
 }
-.border1 {
+
+.gumb:focus-visible {
+    outline: 3px solid #f4f4f5;
+    outline-offset: 3px;
+}
+
+.okvir {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #27272a;
     border: 2px solid #38bdf8;
+    border-radius: 12px;
+    animation: fade 1s;
+}
+
+.okvir h2 {
+    margin-top: 0;
+    font-size: 28px;
+}
+
+.kartice {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.kartice article {
+    padding: 16px;
     background-color: #27272a;
     border-radius: 8px;
-    padding: 8px;
+}
+
+.kartice h3 {
+    margin-top: 0;
+    color: #38bdf8;
+}
+
+footer {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid #3f3f46;
     text-align: center;
-    animation: fade 1.5s;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
 }
-.gumbi-stupac {
+
+footer nav {
     display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
 }
+
+footer p,
+footer a {
+    color: #a1a1aa;
+}
+
+footer a:hover {
+    color: #38bdf8;
+}
+
 @keyframes fade {
-    from { 
-        opacity: 0; 
+    from {
+        opacity: 0;
         transform: translateY(15px);
     }
-    to { opacity: 1; 
+    to {
+        opacity: 1;
         transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
     }
 }

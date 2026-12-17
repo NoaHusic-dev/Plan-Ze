@@ -8,23 +8,47 @@
 </head>
 <body>
     <header>
-        <h1 class="border">Plan Ze</h1>
+        <h1>Plan Ze</h1>
         <nav>
-            <a href="User/login.html"><button>Prijava</button></a>
-            <a href="User/register.html"><button>Registracija</button></a>
-            <a href="dashboard.html"><button>Dashboard</button></a>
+            <a class="gumb gumb-obrub" href="/frontend/saznaj-vise">Saznaj više</a>
         </nav>
     </header>
 
     <main>
-        <div class="border1">
+        <section class="okvir">
+            <h2>Ze za generaciju Ze</h2>
             <p>Jednostavan planer za školske zadaće, ispite, predmete i rokove.</p>
-            <div class="gumbi-stupac">
-                <a href="User/register.html"><button>Započni</button></a>
-                <a href="User/login.html"><button>Već imam račun</button></a>
+            <div class="gumbi">
+                <a class="gumb" href="User/register.html">Započni</a>
+                <a class="gumb gumb-obrub" href="User/login.html">Već imam račun</a>
             </div>
-        </div>
+        </section>
+
+        <section class="kartice">
+            <article>
+                <h3>Zadaće</h3>
+                <p>Zapiši što trebaš napraviti i do kada.</p>
+            </article>
+            <article>
+                <h3>Ispiti</h3>
+                <p>Vidi koji te ispiti čekaju i pripremi se na vrijeme.</p>
+            </article>
+            <article>
+                <h3>Predmeti</h3>
+                <p>Drži obveze složene po predmetima.</p>
+            </article>
+        </section>
     </main>
+
+    <footer>
+        <nav aria-label="Poveznice u podnožju">
+            <a href="privatnost.html">Politika privatnosti</a>
+            <a href="uvjeti.html">Uvjeti korištenja</a>
+            <a href="https://noahusicdev.site/kontakt">Kontakt</a>
+            <a href="https://github.com/NoaHusic-dev/Plan-Ze" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+        <p>&copy; 2026 Plan Ze · Sva prava pridržana.</p>
+    </footer>
 
     <script src="js/main.js"></script>
 </body>

@@ -1,25 +1,31 @@
 <!DOCTYPE html>
-<html>
+<html lang="hr">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Prijava - Plan Ze</title>
     <link rel="stylesheet" href="../css/auth.css">
 </head>
 <body>
-<form action="/frontend/php/login_page.php" method="post">
-    <h3>Login Form</h3>
-    <div class="container">
-        <label for="email"><b>Email:</b></label>
-        <input type="email" placeholder="Enter Email" name="email" required>
-        <br><br>
-        <label for="passwd"><b>Lozinka:</b></label>
-        <input type="password" placeholder="Enter Password" name="passwd" required>
-        <br><br>
-        <span class="pswd"><a href="#">Zaboravljena lozinka?</a></span>
-        <br><br>
-        <label><input type="checkbox" name="remember"> Ostavi me prijavljenog</label>
-        <br><br>
+    <a class="natrag" href="../index.html">← Natrag na početnu</a>
+
+    <form action="/frontend/php/login_page.php" method="post">
+        <h1>Prijava</h1>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Unesi email" autocomplete="email" required>
+
+        <label for="passwd">Lozinka</label>
+        <input type="password" id="passwd" name="passwd" placeholder="Unesi lozinku" autocomplete="current-password" required>
+
+        <div class="opcije">
+            <label><input type="checkbox" name="remember"> Ostavi me prijavljenog</label>
+            <a href="#">Zaboravljena lozinka?</a>
+        </div>
+
         <button type="submit">Prijavi se</button>
-    </div>
-</form>
+
+        <p>Nemaš račun? <a href="register.html">Registriraj se</a></p>
+    </form>
 </body>
 </html>

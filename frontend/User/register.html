@@ -1,25 +1,29 @@
 <!DOCTYPE html>
-<html>
+<html lang="hr">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Registracija - Plan Ze</title>
     <link rel="stylesheet" href="../css/auth.css">
 </head>
 <body>
-<form action="register_page.php" method="post">
-    <h3>Registracija</h3>
-    <div class="container">
-        <label for="email"><b>Email</b></label>
-        <input type="email" name="email" id="email" required>
-        <br><br>
-        <label for="psw"><b>Lozinka</b></label>
-        <input type="password" name="psw" id="psw" required>
-        <br><br>
-        <label for="psw-repeat"><b>Ponovi lozinku</b></label>
-        <input type="password" name="psw-repeat" id="psw-repeat" required>
-        <br><br>
-        <button type="submit" class="registerbtn">Početak</button>
-    </div>
-    <p>Već imate račun? <a href="login.html">Prijava</a></p>
-</form>
+    <a class="natrag" href="../index.html">← Natrag na početnu</a>
+
+    <form action="register_page.php" method="post">
+        <h1>Registracija</h1>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Unesi email" autocomplete="email" required>
+
+        <label for="psw">Lozinka</label>
+        <input type="password" id="psw" name="psw" placeholder="Najmanje 8 znakova" autocomplete="new-password" minlength="8" required>
+
+        <label for="psw-repeat">Ponovi lozinku</label>
+        <input type="password" id="psw-repeat" name="psw-repeat" placeholder="Ponovi lozinku" autocomplete="new-password" minlength="8" required>
+
+        <button type="submit">Registriraj se</button>
+
+        <p>Već imaš račun? <a href="login.html">Prijavi se</a></p>
+    </form>
 </body>
 </html>
